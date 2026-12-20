@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.1.0/prompt-library-v1.1.0.apk",
-  "sha256": "00f626add01aa6d71149b4f928b8bfcbbb4d3d98738f44d08254b18c9da740d5",
-  "changelog": "新增 App 内自动检测更新：打开自动检测新版，点下载覆盖安装，数据不丢。修复搜索框布局溢出。",
+  "versionName": "1.2.0",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.2.0/prompt-library-v1.2.0.apk",
+  "sha256": "135d39e662fb6d994955819d184fbda72a50bfc34ca92112631c15789937a8fa",
+  "changelog": "联网收集真数据：15 个公开来源，每批最多收 250 条，打开自动收集；已有的不重复收，点过不喜欢的永不搜回，低质量自动拦截。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
