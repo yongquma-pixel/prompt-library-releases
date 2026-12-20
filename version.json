@@ -1,9 +1,9 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.2.1/prompt-library-v1.2.1.apk",
-  "sha256": "b6a778f15a12f1834cf745a5dcef478b145388257977b7da50c88994a942aa8d",
-  "changelog": "联网收集加国内镜像兜底：raw 连不上自动切换镜像，封面图、查更新、下载安装包同样兜底。",
+  "versionName": "1.3.0",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.3.0/prompt-library-v1.3.0.apk",
+  "sha256": "e5ac6c6331b54d397d6602576b94082577ad3c37598155b833121d2268200a88",
+  "changelog": "首页卡片水平对齐双列网格；来源从 15 个扩到 57 个；顶部统计栏按空间同款重做。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
