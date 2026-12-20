@@ -1,0 +1,10 @@
+{
+  "versionName": "1.0.9",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.0.9/prompt-library-v1.0.9.apk",
+  "sha256": "",
+  "changelog": "当前版本。后续新版会在这里发布，App 打开时自动检测。",
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "publishedAt": "2026-12-21"
+}
