@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.3",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.3/prompt-library-v1.4.3.apk",
-  "sha256": "b803367e2958455463a61a96ee91ccb904a62b33e86ec43b9127411d43d07abe",
-  "changelog": "Muse 图标换奶龙头像；收藏可切换大图网格/列表；导出模块做完（AI分析包/备份/批量文件包）。",
+  "versionName": "1.4.4",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.4/prompt-library-v1.4.4.apk",
+  "sha256": "36c0ca1739cc121dad6d380a2623a37ee7b166d5fea15c8a7b4aae2e24f0234f",
+  "changelog": "新增徽标完整显示；收集数字逐段滚动；收藏按分类筛选；导出和我的页布局重做。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
