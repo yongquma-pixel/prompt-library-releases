@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.1",
-  "versionCode": 17,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.1/prompt-library-v1.4.1.apk",
-  "sha256": "789b722460b41dc79301d9fa2740d47015b19e9eedf9cd144d04753a03b54da1",
-  "changelog": "改名灵感猫，换新图标；详情页底部按钮液态玻璃重做，整齐不换行。",
+  "versionName": "1.4.2",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.2/prompt-library-v1.4.2.apk",
+  "sha256": "746fbe9b74dbe2136275a55d8d9f8870209c70d31df2c2e0cfd94595644312bb",
+  "changelog": "ChatGPT/Muse 换品牌图标；收藏界面重做；智能线路：开VPN走原源，没开自动走国内镜像。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
