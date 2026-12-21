@@ -1,9 +1,9 @@
 {
-  "versionName": "1.6.2",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.2/prompt-library-v1.6.2.apk",
-  "sha256": "2fa282502ff3feed4d5971190f582b6ed2f0918d55db237b5fa1ed8597f775e5",
-  "changelog": "质量优化：AI学习续学、真实费用、任务恢复、完整备份包。",
+  "versionName": "1.6.3",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.3/prompt-library-v1.6.3.apk",
+  "sha256": "2dddeb9acd815f897aafb046c7fcdc8eba05b7ab6a5a067654bd158a14e57d50",
+  "changelog": "稳定收尾：备份完整性回滚、任务恢复、费用口径。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
