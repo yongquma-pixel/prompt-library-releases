@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.5",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.5/prompt-library-v1.4.5.apk",
-  "sha256": "2efbce46b9d1f39bbee1a03b1b7b9313e7c3191eef8b54067d55e861cdeacfb3",
-  "changelog": "Muse 官方图标并拉起手机 Muse；提示条悬浮；提示词全文翻译中文；自动收集新条目浮条提示不跳页。",
+  "versionName": "1.4.6",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.6/prompt-library-v1.4.6.apk",
+  "sha256": "6785fbbd43e3ee3b80dd6ce792091af8939f4cd14487e3a7f8e23544d880bb22",
+  "changelog": "离线翻译包；多API优先与失败切换；断网看缓存；仅WiFi自动收集；液态玻璃导航。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
