@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.8",
-  "versionCode": 24,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.8/prompt-library-v1.4.8.apk",
-  "sha256": "170fc7cab891627cdeb8947474861e6ec57cc83c799fc5086570f2c195862ed8",
-  "changelog": "边框看得清；深色模式；新增浮条可隐藏；启动更快；AI接口渐变卡。",
+  "versionName": "1.4.9",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.9/prompt-library-v1.4.9.apk",
+  "sha256": "21fd52de966806450d583a87cb7810d5c8feed534f704fd07198d36169ce3e37",
+  "changelog": "首页收藏图片无边框；打开自动查更新；顶栏修复；更丝滑。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
