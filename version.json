@@ -1,9 +1,9 @@
 {
-  "versionName": "1.3.1",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.3.1/prompt-library-v1.3.1.apk",
-  "sha256": "70517441fd41a21bb8ed7296f4fae8e31c6b749a83f2602799c5d70c8ac9b1d1",
-  "changelog": "收集新增数字滚动动画与 +N 提示；英文标题自动逐批翻中文；我的页数字与首页同步。",
+  "versionName": "1.4.0",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.0/prompt-library-v1.4.0.apk",
+  "sha256": "0222e8122949ab19340fae3124c3419b5d7e1f1d5e49fa672c055636e2803446",
+  "changelog": "复制提示词打开 ChatGPT/Muse；接入 DeepSeek API（可设每日调用上限，详情页 AI 改写）；已隐藏提示条贴底加深；点不喜欢原地移除不跳页。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
