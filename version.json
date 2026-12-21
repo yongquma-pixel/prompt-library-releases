@@ -1,9 +1,9 @@
 {
-  "versionName": "1.6.4",
-  "versionCode": 33,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.4/prompt-library-v1.6.4.apk",
-  "sha256": "435f4d1308638ce4a197368dee0fb052fbba1f217d4aff0cb7fb72174e27013d",
-  "changelog": "定向修复：备份不重复、断网自动恢复、预算时序。",
+  "versionName": "1.7.0",
+  "versionCode": 34,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.0/prompt-library-v1.7.0.apk",
+  "sha256": "b72f5ccdfb6c5b6f346ff00844b6fa997cadc8442e652f0e01132ef6dabd908a",
+  "changelog": "本地提示词适配：复杂提示词先预览再带入作图。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
