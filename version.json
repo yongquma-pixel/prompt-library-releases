@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.2",
-  "versionCode": 36,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.2/prompt-library-v1.7.2.apk",
-  "sha256": "76d2c8ef219631339ee6cf82c7df22696ffd418d444dc5ce2e4d44d3bb02f6ad",
-  "changelog": "解析深度优化，新增解析对照测试模块。",
+  "versionName": "1.7.3",
+  "versionCode": 37,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.3/prompt-library-v1.7.3.apk",
+  "sha256": "8e2d2bdbdc615c54c99d254f5d0b43e81fb3f3aa208c861f249300d2f4c87f3b",
+  "changelog": "解析结构修复，新增历史批次复测与新旧对比导出。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
