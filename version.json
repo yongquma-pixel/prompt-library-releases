@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 34,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.0/prompt-library-v1.7.0.apk",
-  "sha256": "b72f5ccdfb6c5b6f346ff00844b6fa997cadc8442e652f0e01132ef6dabd908a",
-  "changelog": "本地提示词适配：复杂提示词先预览再带入作图。",
+  "versionName": "1.7.1",
+  "versionCode": 35,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.1/prompt-library-v1.7.1.apk",
+  "sha256": "cd0664dfa830a79f7d677561668575e3cc38ec0a1695c85a0d71e4ec378c1b26",
+  "changelog": "本地解析增强：多方案拆分、参考图修复、多人物身份判断。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
