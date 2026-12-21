@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 28,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.2/prompt-library-v1.5.2.apk",
-  "sha256": "3d594640817113afa083fd7ad77cd8ec12902a3cca50fd54308bfce88cca45d1",
-  "changelog": "作图页新风格；AI润色去掉其他模型指令。",
+  "versionName": "1.6.0",
+  "versionCode": 29,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.0/prompt-library-v1.6.0.apk",
+  "sha256": "bd5874e7cb0a2d94d0c9d14145fd136c3c5aaef34d36378714afff17e3dde7b5",
+  "changelog": "AI成长中心：长期记忆、偏好学习、经验检索、费用控制。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
