@@ -1,10 +1,10 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 29,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.0/prompt-library-v1.6.0.apk",
-  "sha256": "bd5874e7cb0a2d94d0c9d14145fd136c3c5aaef34d36378714afff17e3dde7b5",
-  "changelog": "AI成长中心：长期记忆、偏好学习、经验检索、费用控制。",
+  "versionName": "1.6.1",
+  "versionCode": 30,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.6.1/prompt-library-v1.6.1.apk",
+  "sha256": "e33a5f9364ba1babd6c94f0b7ea13e246fbfd741dd79a2f7d0c12dab8e1430b2",
+  "changelog": "基础修复：分页不重复、备份合并、生图任务恢复、凭据加密。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "publishedAt": "2026-12-21"
+  "publishedAt": "2026-12-22"
 }
