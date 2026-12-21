@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.2",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.2/prompt-library-v1.4.2.apk",
-  "sha256": "746fbe9b74dbe2136275a55d8d9f8870209c70d31df2c2e0cfd94595644312bb",
-  "changelog": "ChatGPT/Muse 换品牌图标；收藏界面重做；智能线路：开VPN走原源，没开自动走国内镜像。",
+  "versionName": "1.4.3",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.3/prompt-library-v1.4.3.apk",
+  "sha256": "b803367e2958455463a61a96ee91ccb904a62b33e86ec43b9127411d43d07abe",
+  "changelog": "Muse 图标换奶龙头像；收藏可切换大图网格/列表；导出模块做完（AI分析包/备份/批量文件包）。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
