@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 26,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.0/prompt-library-v1.5.0.apk",
-  "sha256": "f4ec8064f27847ec61f36cbc4648d005b2e8e433bf443f7e295cfd78ca213d09",
-  "changelog": "手机作图：控制电脑生图、真实进度、作品管理、温度显示。",
+  "versionName": "1.5.1",
+  "versionCode": 27,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.1/prompt-library-v1.5.1.apk",
+  "sha256": "6d6110355ec973f22feb4cae582a0da28ea2d1ee2948a10b54e528cf11751ab5",
+  "changelog": "作图进底部导航；作图界面重做；提示词自动导入；缓存可自定义。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
