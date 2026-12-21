@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.1",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.1/prompt-library-v1.5.1.apk",
-  "sha256": "6d6110355ec973f22feb4cae582a0da28ea2d1ee2948a10b54e528cf11751ab5",
-  "changelog": "作图进底部导航；作图界面重做；提示词自动导入；缓存可自定义。",
+  "versionName": "1.5.2",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.2/prompt-library-v1.5.2.apk",
+  "sha256": "3d594640817113afa083fd7ad77cd8ec12902a3cca50fd54308bfce88cca45d1",
+  "changelog": "作图页新风格；AI润色去掉其他模型指令。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
