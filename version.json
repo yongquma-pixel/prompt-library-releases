@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.0/prompt-library-v1.4.0.apk",
-  "sha256": "0222e8122949ab19340fae3124c3419b5d7e1f1d5e49fa672c055636e2803446",
-  "changelog": "复制提示词打开 ChatGPT/Muse；接入 DeepSeek API（可设每日调用上限，详情页 AI 改写）；已隐藏提示条贴底加深；点不喜欢原地移除不跳页。",
+  "versionName": "1.4.1",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.1/prompt-library-v1.4.1.apk",
+  "sha256": "789b722460b41dc79301d9fa2740d47015b19e9eedf9cd144d04753a03b54da1",
+  "changelog": "改名灵感猫，换新图标；详情页底部按钮液态玻璃重做，整齐不换行。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
