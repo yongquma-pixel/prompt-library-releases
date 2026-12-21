@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.6",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.6/prompt-library-v1.4.6.apk",
-  "sha256": "6785fbbd43e3ee3b80dd6ce792091af8939f4cd14487e3a7f8e23544d880bb22",
-  "changelog": "离线翻译包；多API优先与失败切换；断网看缓存；仅WiFi自动收集；液态玻璃导航。",
+  "versionName": "1.4.7",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.7/prompt-library-v1.4.7.apk",
+  "sha256": "d2cde825fdfe8f9f0a1810d786f43148a670f371bd78d19a83ef864f26597f0c",
+  "changelog": "模型下拉不用手写；改图分类修复；AI设置新界面；火山引擎和自定义服务商；调用费用统计。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
