@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.1",
-  "versionCode": 35,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.1/prompt-library-v1.7.1.apk",
-  "sha256": "cd0664dfa830a79f7d677561668575e3cc38ec0a1695c85a0d71e4ec378c1b26",
-  "changelog": "本地解析增强：多方案拆分、参考图修复、多人物身份判断。",
+  "versionName": "1.7.2",
+  "versionCode": 36,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.2/prompt-library-v1.7.2.apk",
+  "sha256": "76d2c8ef219631339ee6cf82c7df22696ffd418d444dc5ce2e4d44d3bb02f6ad",
+  "changelog": "解析深度优化，新增解析对照测试模块。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
