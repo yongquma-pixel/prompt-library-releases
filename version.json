@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.9",
-  "versionCode": 25,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.9/prompt-library-v1.4.9.apk",
-  "sha256": "21fd52de966806450d583a87cb7810d5c8feed534f704fd07198d36169ce3e37",
-  "changelog": "首页收藏图片无边框；打开自动查更新；顶栏修复；更丝滑。",
+  "versionName": "1.5.0",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.5.0/prompt-library-v1.5.0.apk",
+  "sha256": "f4ec8064f27847ec61f36cbc4648d005b2e8e433bf443f7e295cfd78ca213d09",
+  "changelog": "手机作图：控制电脑生图、真实进度、作品管理、温度显示。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
