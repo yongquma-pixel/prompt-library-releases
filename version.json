@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.7",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.7/prompt-library-v1.4.7.apk",
-  "sha256": "d2cde825fdfe8f9f0a1810d786f43148a670f371bd78d19a83ef864f26597f0c",
-  "changelog": "模型下拉不用手写；改图分类修复；AI设置新界面；火山引擎和自定义服务商；调用费用统计。",
+  "versionName": "1.4.8",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.4.8/prompt-library-v1.4.8.apk",
+  "sha256": "170fc7cab891627cdeb8947474861e6ec57cc83c799fc5086570f2c195862ed8",
+  "changelog": "边框看得清；深色模式；新增浮条可隐藏；启动更快；AI接口渐变卡。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-21"
