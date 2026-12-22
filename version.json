@@ -1,9 +1,10 @@
 {
-  "versionName": "1.8.1",
-  "versionCode": 44,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.1/prompt-library-v1.8.1.apk",
-  "sha256": "6d159d8011ffd47688fe555e7e7647ede9d040e57f801d2522b2110cbef9957f",
-  "changelog": "智能解析：本地先处理，复杂再交AI。",
+  "versionName": "1.8.2",
+  "versionCode": 45,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.2/prompt-library-v1.8.2.apk",
+  "sha256": "6a902e0b2bb039d73f293a3b733930e237e830e15feb5bebfcd3f8d3f1c505ed",
+  "apkSizeBytes": 41757076,
+  "changelog": "灵感猫 v1.8.2 更新内容\n【全局 UI 精修】\n• 全新设计系统：统一颜色、间距、圆角、字体与公共组件，保留粉紫蓝柔光与玻璃质感\n• 全局图标升级为 Phosphor 图标，导航选中实心、普通线性，风格统一\n• 底部导航精修：作图按钮恒为橙色圆形，修复选中变黑色方块，选中动画更自然\n• 首页：统计层级更清晰，悬浮搜索栏不再透字，卡片评分标签更轻盈，封面加载/失败/无封面状态分明\n• 收藏：统计区压缩，卡片底部改为复制+更多，更多里含发送 ChatGPT/Muse、改写、智能解析、电脑生成、编辑、移动分类\n• 作图：设备状态卡不再挤成竖排，离线提示更简洁，负面提示词可折叠，工作流滑动选择，生成进度更清晰\n• 数据中心：信息层级整理，最近任务 3 条、最近文件 5 条，快捷操作只留常用四项\n• 我的：设置改分组大卡，开发调试默认折叠，页面不再过长\n• 深色模式同步精修，深灰蓝紫层次\n【分享与解析】\n• 修复分享任务点 App 跳不进去：恢复系统分享面板，文件授权修复\n• 发送给新增 Muse、DeepSeek（ChatGPT/Muse/DeepSeek/其他AI）\n• 卡片与详情显示解析状态：已本地解析/AI已解析/已采用/待检查\n【其他】\n• 移动网络显示今日已用流量，我的页可看本次启动与今日累计\n• App 内更新弹窗显示详细更新内容与更新包大小，下载显示已下载/总大小",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
