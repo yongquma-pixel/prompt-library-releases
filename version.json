@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.4",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.4/prompt-library-v1.7.4.apk",
-  "sha256": "4e7a0c231dbc47fec0cca6a3c4987fe2aa1979e59633cc14c6ba27ef56f783a5",
-  "changelog": "一键置顶、国内数据源增加、改图滑动对比、缓存加速。",
+  "versionName": "1.7.5",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.5/prompt-library-v1.7.5.apk",
+  "sha256": "dae3e5c697c9c2534c6a4795cd6b0fe85f62d2e756b3aa9d53bae432c8a7e35b",
+  "changelog": "修复封面显示与卡顿，后台缓存让路。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
