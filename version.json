@@ -1,11 +1,11 @@
 {
-  "versionName": "1.8.4",
-  "versionCode": 47,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.4/prompt-library-v1.8.4.apk",
-  "sha256": "0655fc9573068853a4fbd99d93655a22e7e9f25312d319dfb0b7857d981303ea",
-  "apkSizeBytes": 41757076,
-  "changelog": "灵感猫 v1.8.4 更新内容\n【紧急修复】\n• 修复更新循环：装好 v1.8.3 后仍反复提示重新安装的问题（版本号标记漏改），更新到本版后不再重复提示\n• 我的页显示的版本号与实际版本一致\n• 新增版本一致性自动检查，防止以后再出现装好还提示更新\n【说明】\n• 本版只修更新提示问题，v1.8.3 的智能解析复用、经验积累、学习包等功能全部保留，数据不受影响",
+  "versionName": "1.8.5",
+  "versionCode": 48,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.5/prompt-library-v1.8.5.apk",
+  "sha256": "ca1d59147724a1743ce53255466987ca4863e27411e7b65f30692c49aa7ea1af",
+  "apkSizeBytes": 42019220,
+  "changelog": "灵感猫 v1.8.5 更新内容\n【一键学习】\n• 学习包分享回灵感猫后点一次「一键学习」整包学会，不用再逐条确认\n• 导入界面只显示可学/重复/暂存/异常数量，推测偏好、冲突知识、改解析规则的条目自动隔离暂存，不乱生效\n• 不同 AI 给的相同知识自动合并保留来源，重复导入不重复增加\n• 成长中心新增学习包记录：整包停用、启用、撤销，撤销不误删其他包支持的知识\n• 历史没确认的学习包可按批次一键处理\n【已分析标记】\n• 导出 AI 分析包后自动标记已分析，下次默认只导未分析的，不再重复喂\n• 卡片和详情显示已分析徽标，详情可取消标记\n【更聪明也更诚实】\n• 改写和作图优化自动参考最多3条已确认知识，忠实解析不乱加原文没有的内容\n• 解析复用按模型、工作流、参考图、身份要求核对，条件变了不乱复用\n• 成长统计只报真实次数，不编准确率和学习等级\n• 外部文件不能自己冒充已确认，确认只能由你在灵感猫里操作\n【说明】\n• 数据库自动升级，数据不丢；旧备份照常可读",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "publishedAt": "2026-12-22"
+  "publishedAt": "2026-12-23"
 }
