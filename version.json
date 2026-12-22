@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.6",
-  "versionCode": 40,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.6/prompt-library-v1.7.6.apk",
-  "sha256": "f10ce8b2acdd6de135409e9a5553591a54b13b66f12cc3a0bd97feea944afe0b",
-  "changelog": "A1.4 解析优化，历史复测完善，缓存修复。",
+  "versionName": "1.7.7",
+  "versionCode": 41,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.7/prompt-library-v1.7.7.apk",
+  "sha256": "017719bdcd25a971796f6f9704ed3841eaa7519d8803abb8930a524ac7c31fd0",
+  "changelog": "非局域网远程控制电脑：加密隧道+口令，不占VPN。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
