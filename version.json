@@ -1,10 +1,10 @@
 {
-  "versionName": "1.8.3",
-  "versionCode": 46,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.3/prompt-library-v1.8.3.apk",
-  "sha256": "020e1a4a5f0a29e7f198a93afc4298c38f6ee77fb47a323553eb7386c8bb74b8",
+  "versionName": "1.8.4",
+  "versionCode": 47,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.4/prompt-library-v1.8.4.apk",
+  "sha256": "0655fc9573068853a4fbd99d93655a22e7e9f25312d319dfb0b7857d981303ea",
   "apkSizeBytes": 41757076,
-  "changelog": "灵感猫 v1.8.3 更新内容\n【智能解析复用与经验积累】\n• 你确认采用过的解析结果会自动复用：原文没变时智能解析直接完成，不再重复花 AI 次数，结果页会写明已复用\n• 你手改解析稿、采用某个版本时，灵感猫会自动记下纠错经验，不用填表\n• AI 分析包升级：包里自带学习指令，发给 ChatGPT/Muse 分析后，把它返回的学习包文件分享回灵感猫，就能保存成知识\n• AI 成长中心新增「知识与经验」：看已积累多少、哪些待确认，点确认后才会参与参考，可停用可删除\n• 数据导出新增「纠错记录」：把真实纠错案例发给 AI 提炼经验（已自动去掉密钥口令）\n• AI 改写时会参考少量你确认过的相关知识；忠实解析不会乱加原文没有的内容\n• 翻译保护品牌占位和参数（--ar、LoRA 等），译完自动还原，不再译坏\n【修复与优化】\n• 首页顶部统计数字不再挤成竖排，大数字完整显示\n• 收藏页、数据页打开更快\n• 收藏页卡片去掉多余的收藏星标\n• 底部导航背景更实，文字不再透出来\n• 作品文件被删后残留记录可清理，删除作品同步清评价记录",
+  "changelog": "灵感猫 v1.8.4 更新内容\n【紧急修复】\n• 修复更新循环：装好 v1.8.3 后仍反复提示重新安装的问题（版本号标记漏改），更新到本版后不再重复提示\n• 我的页显示的版本号与实际版本一致\n• 新增版本一致性自动检查，防止以后再出现装好还提示更新\n【说明】\n• 本版只修更新提示问题，v1.8.3 的智能解析复用、经验积累、学习包等功能全部保留，数据不受影响",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
