@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.8",
-  "versionCode": 42,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.8/prompt-library-v1.7.8.apk",
-  "sha256": "d3a61997d3d818d7232ae3262165150ddc5df1f515b2d62d18a0e7e9f9598601",
-  "changelog": "删除远程隧道，恢复纯局域网。",
+  "versionName": "1.8.0",
+  "versionCode": 43,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.0/prompt-library-v1.8.0.apk",
+  "sha256": "8a2abd73ce3eee1e3a39cc56fe079b9f6c8dd6c88753af58641ba1488e5938f4",
+  "changelog": "外部AI批量解析、数据中心、多版本对照。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
