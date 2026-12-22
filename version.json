@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.7",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.7/prompt-library-v1.7.7.apk",
-  "sha256": "017719bdcd25a971796f6f9704ed3841eaa7519d8803abb8930a524ac7c31fd0",
-  "changelog": "非局域网远程控制电脑：加密隧道+口令，不占VPN。",
+  "versionName": "1.7.8",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.7.8/prompt-library-v1.7.8.apk",
+  "sha256": "d3a61997d3d818d7232ae3262165150ddc5df1f515b2d62d18a0e7e9f9598601",
+  "changelog": "删除远程隧道，恢复纯局域网。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
