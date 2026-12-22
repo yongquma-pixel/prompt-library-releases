@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 43,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.0/prompt-library-v1.8.0.apk",
-  "sha256": "8a2abd73ce3eee1e3a39cc56fe079b9f6c8dd6c88753af58641ba1488e5938f4",
-  "changelog": "外部AI批量解析、数据中心、多版本对照。",
+  "versionName": "1.8.1",
+  "versionCode": 44,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.1/prompt-library-v1.8.1.apk",
+  "sha256": "6d159d8011ffd47688fe555e7e7647ede9d040e57f801d2522b2110cbef9957f",
+  "changelog": "智能解析：本地先处理，复杂再交AI。",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "publishedAt": "2026-12-22"
