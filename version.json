@@ -1,11 +1,11 @@
 {
-  "versionName": "1.8.8",
-  "versionCode": 51,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.8/prompt-library-v1.8.8.apk",
-  "sha256": "c6fc3cfe6f5e08808274026407a888d40af7ffea398b5174287f474482e1ac75",
+  "versionName": "1.8.9",
+  "versionCode": 52,
+  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.8.9/prompt-library-v1.8.9.apk",
+  "sha256": "d55bafc0ea73a5de78c6fbdbf55d45a533518d1b2320087ce9695f2cd62731c2",
   "apkSizeBytes": 42297748,
-  "changelog": "灵感猫 v1.8.8 更新内容\n\n1. 修复更新下载慢（根因：后台自动收集/图片缓存/标题翻译与更新包抢带宽，且下载锁死第一条连上的慢线路不换线）：下载更新期间后台任务自动暂停让路，下载结束自动恢复，不用手动关。\n2. 线路竞速选最快：GitHub 直连与 5 条国内代理并行测速（每条只探 256KB），自动用最快的那条下载，不再靠 VPN/国内模式猜线路。\n3. 太慢自动换线续传：10 秒内平均速度低于 50KB/s 自动切换下一条线路，已下载部分保留续传不重下；下载中断/失败也保留进度，下次重试接着下。\n4. 下载进度看得清：显示已下载/总大小、当前速度、预计剩余时间、正在用的线路名；校验通过才安装，包损坏自动删除重下。\n5. 包含 v1.8.7 全部内容：作品左右滑连看与双图对比、作图页两行设备卡与一键预设、参数卡片化、提示词输入框美化。\n\n包大小：40.3MB（42,297,748 字节）\n未实测：真机 VPN/WiFi 实际下载速度与换线效果需咏全手机确认（本机已用模拟服务器验证竞速选线、停滞换线、断点续传与后台暂停逻辑）。\n",
-  "minSupportedVersionCode": 1,
+  "changelog": "灵感猫 v1.8.9 更新内容\n\n1. 首页排序：没看过+封面已缓存排最前秒显示，没看过+未缓存中间，看过的最后；翻页顺序稳定不重复不漏。\n2. 精选100封面优先缓存：未看过的精选封面先补，打开首页就开始（WiFi下），数据页可看已缓存进度。\n3. 85分门槛：低于85分的图片不再收集入库，存量低分首页不显示（不删除，收藏的保留）。\n4. 国内源新增3个：图片视频提示词库、AI生图提示词库（中文）、AI图片提示词大全，无VPN走国内镜像优先，慢慢不用一直开VPN。\n5. 图片缓存管理移到数据页：数据→图片缓存，统计、上限、清理、精选100状态都在里面；我的里保留入口跳转。\n包大小约40.3MB。\n",
+  "minSupportedVersionCode": 11,
   "forceUpdate": false,
-  "publishedAt": "2026-12-23"
+  "publishedAt": "2026-12-23T15:20:32.110702+08:00"
 }
