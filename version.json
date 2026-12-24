@@ -1,11 +1,1 @@
-{
-  "versionName": "1.9.4",
-  "versionCode": 57,
-  "apkUrl": "https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v1.9.4/prompt-library-v1.9.4.apk",
-  "sha256": "ae39cff2035db2b6e7415c756525cbcccba643ec334e46fc108219d5c59f3221",
-  "apkSizeBytes": 42822036,
-  "changelog": "灵感猫 v1.9.4 更新内容\n\n1. 首页延迟刷新（方案2）：收集时列表不整页刷新、图片不重载、位置不动，只实时更新数量并显示「新增 N 条，点查看」浮条，点浮条才合并新条目；分类/搜索/收藏页同样不打扰。\n2. 我的页顶部恢复之前样子：图标+灵感猫+版本号+已收集条数+一行五数据（已收集/图片/视频/收藏/精选），间距舒展。\n3. 我的页取消重复入口：手机作图（底部已有）、图片缓存（数据页已有）移除，数据源保留，功能本身不删。\n\n4. 存储明细：数据中心缓存设置里新增，显示图片缓存/数据库/作品/备份导出/更新包/翻译模型/其他占用与合计（对齐系统数据+缓存）。\n\n5. 首页状态区显示今日已补缓存张数和 MB。\n\n6. 视频只添加 95 分以上的（图片仍 80 分，收藏保留）。\n\n7. 首页默认只显示图片，点「视频」才显示视频。\n\n包大小约 40.8MB。",
-  "minSupportedVersionCode": 11,
-  "forceUpdate": false,
-  "publishedAt": "2026-12-24T12:20:04+08:00"
-}
+{"versionName":"2.0.3","versionCode":66,"apkUrl":"https://github.com/yongquma-pixel/prompt-library-releases/releases/download/v2.0.3/prompt-library-v2.0.3.apk","sha256":"b2368720f2f4f143b23b2b2962870464022a0a0a439d96b21cd655911cc382c3","apkSizeBytes":43280788,"changelog":"灵感猫 v2.0.3：创意抽卡、创作知识库、学习系统V2、反馈验证、打分模式。包约41.3MB。","minSupportedVersionCode":11,"forceUpdate":false,"publishedAt":"2026-12-24T20:40:00+08:00"}
